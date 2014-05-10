@@ -1,8 +1,9 @@
 # Development Best Practices
 
-## Introduction
-* [Python Coding Standards]()
-* [Git Best Practices]()
+[Best Practices](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
+[Python Coding Standards](https://github.com/trein/dev-best-practices/wiki/Python-Coding-Standards)
+[Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
+[Git Commit Best Practices](https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices)
 
 ## TODO
 * Add best Git practices (commit summary, description)
