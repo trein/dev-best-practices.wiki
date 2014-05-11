@@ -1,7 +1,7 @@
 # Python Coding Standards
 
 ## Introduction
-We use a slightly modified version of the official [Style Guide for Python Code (PEP 8)](http://www.python.org/dev/peps/pep-0008/) and [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html) as a basis for our coding standards. This article describes our modifications and additions and also contains a summary of the coding standards. Reading the official style guide is highly recommended before moving on, as this article merely complements it. A code-based summary of formatting rules can be found on [`sample_code.py`](https://github.com/trein/python-style-guide/blob/master/sample_code.py).
+We use a slightly modified version of the official [Style Guide for Python Code (PEP 8)](http://www.python.org/dev/peps/pep-0008/) and [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html) as a basis for our coding standards. This article describes our modifications and additions and also contains a summary of the coding standards. Reading the official style guide is highly recommended before moving on, as this article merely complements it.
 
 ## Required Reading
 * [Python Best Practices](http://docs.python-guide.org/en/latest/)
