@@ -8,6 +8,7 @@ We use a slightly modified version of the official [Style Guide for Python Code 
 * [Python Best Practice Patterns by Vladimir Keleshev](http://stevenloria.com/python-best-practice-patterns-by-vladimir-keleshev-notes/)
 * [Style Guide for Python code](http://www.python.org/dev/peps/pep-0008/)
 * [Google Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html)
+* [Guide to Python's Magic Methods](http://www.rafekettler.com/magicmethods.html)
 
 ## Quick Reference
 Already read the entire document and want to quickly check a style rule? Take a look at [this](https://github.com/trein/dev-best-practices/blob/master/sample_code.py) sample code which provides a simple summary of the main formatting rules.
