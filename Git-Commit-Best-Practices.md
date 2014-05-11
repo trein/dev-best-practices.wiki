@@ -50,7 +50,7 @@ Further paragraphs come after blank lines.
 
 ### Examples of good practice
 
-__Example 1__(no description, only summary)
+__Example 1__ (no description, only summary)
 
 ```
   commit 3114a97ba188895daff4a3d337b2c73855d4632d
@@ -60,7 +60,7 @@ __Example 1__(no description, only summary)
     Update default policies for KVM guest PIT & RTC timers
 ```
 
-__Example 2__(description as bullet points)
+__Example 2__ (description as bullet points)
 ```
   commit ae878fc8b9761d099a4145617e4a48cbeb390623
   Author: [removed]
@@ -73,7 +73,7 @@ __Example 2__(description as bullet points)
      - Allow for destruction of an instance while leaving the domain
 ```
 
-__Example 3__(description as plain text)
+__Example 3__ (description as plain text)
 
 ```
   commit 31336b35b4604f70150d0073d77dbf63b9bf7598
