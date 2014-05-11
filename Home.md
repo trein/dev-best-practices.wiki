@@ -7,7 +7,6 @@
 
 ## TODO
 * Add best Git practices (commit summary, description)
-* Add Git command line aliases
 * Add Python Best practices examples
 
 ## Contributing
