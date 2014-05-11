@@ -6,7 +6,6 @@
 - [Git Tips](https://github.com/trein/dev-best-practices/wiki/Git-Tips)
 
 ## TODO
-* Add best Git practices (commit summary, description)
 * Add Python Best practices examples
 
 ## Contributing
