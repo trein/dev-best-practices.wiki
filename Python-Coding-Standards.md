@@ -261,48 +261,58 @@ Inheriting from `object` is needed to make properties work properly, and it will
 Use the format method or the `%` operator for formatting strings, even when the parameters are all strings. Use your best judgement to decide between `+` and `%` (or format) though.
 
 ```python
- Yes: x = a + b
-     x = '%s, %s!' % (imperative, expletive)
-     x = '{}, {}!'.format(imperative, expletive)
-     x = 'name: %s; score: %d' % (name, n)
-     x = 'name: {}; score: {}'.format(name, n)
-No: x = '%s%s' % (a, b)  # use + in this case
-    x = '{}{}'.format(a, b)  # use + in this case
-    x = imperative + ', ' + expletive + '!'
-    x = 'name: ' + name + '; score: ' + str(n)
+# Yes:
+x = a + b
+x = '%s, %s!' % (imperative, expletive)
+x = '{}, {}!'.format(imperative, expletive)
+x = 'name: %s; score: %d' % (name, n)
+x = 'name: {}; score: {}'.format(name, n)
+
+# No:
+x = '%s%s' % (a, b)  # use + in this case
+x = '{}{}'.format(a, b)  # use + in this case
+x = imperative + ', ' + expletive + '!'
+x = 'name: ' + name + '; score: ' + str(n)
 ```
 
 Avoid using the `+` and `+=` operators to accumulate a string within a loop. Since strings are immutable, this creates unnecessary temporary objects and results in quadratic rather than linear running time. Instead, add each substring to a list and `''.join` the list after the loop terminates (or, write each substring to a `io.BytesIO buffer`).
 
 ```python
-Yes: items = ['<table>']
-     for last_name, first_name in employee_list:
-         items.append('<tr><td>%s, %s</td></tr>' % (last_name, first_name))
+#Yes:
+items = ['<table>']
+for last_name, first_name in employee_list:
+     items.append('<tr><td>%s, %s</td></tr>' % (last_name, first_name))
      items.append('</table>')
      employee_table = ''.join(items)
-No: employee_table = '<table>'
-    for last_name, first_name in employee_list:
-        employee_table += '<tr><td>%s, %s</td></tr>' % (last_name, first_name)
+
+# No:
+employee_table = '<table>'
+for last_name, first_name in employee_list:
+    employee_table += '<tr><td>%s, %s</td></tr>' % (last_name, first_name)
     employee_table += '</table>'
 ```
 
 Be consistent with your choice of string quote character within a file. Pick `'` or `"` and stick with it. It is okay to use the other quote character on a string to avoid the need to `\` escape within the string.
 
 ```python
-Yes:
+# Yes:
   Python('Why are you hiding your eyes?')
   Gollum("I'm scared of lint errors.")
   Narrator('"Good!" thought a happy Python reviewer.')
-No:
+
+# No:
   Python("Why are you hiding your eyes?")
   Gollum('The lint. It burns. It burns us.')
   Gollum("Always the great lint. Watching. Watching.")
+```
+
 Prefer """ for multi-line strings rather than '''. Projects may choose to use ''' for all non-docstring multi-line strings if and only if they also use ' for regular strings. Doc strings must use """ regardless. Note that it is often cleaner to use implicit line joining since multi-line strings do not flow with the indentation of the rest of the program:
 
-Yes:
+```python
+# Yes:
   print ("This is much nicer.\n"
          "Do it this way.\n")
-No:
+# No:
     print """This is pretty ugly.
 Don't do this.
 """
@@ -489,9 +499,12 @@ If your TODO is of the form "At a future date do something" make sure that you e
 Imports should be on separate lines.
 
 ```python
-Yes: import os
-     import sys
-No:  import os, sys
+# Yes:
+import os
+import sys
+
+# No:
+import os, sys
 ```
 
 Imports are always put at the top of the file, just after any module comments and doc strings and before module globals and constants. Imports should be grouped with the order being most generic to least generic:
@@ -515,11 +528,10 @@ from Foob import ar
 Generally only one statement per line. However, you may put the result of a test on the same line as the test only if the entire statement fits on one line. In particular, you can never do so with try/except since the try and except can't both fit on the same line, and you can only do so with an if if there is no else.
 
 ```python
-Yes:
-
+# Yes:
   if foo: bar(foo)
-No:
 
+# No:
   if foo: bar(foo)
   else:   baz(foo)
 
