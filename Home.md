@@ -8,9 +8,9 @@
 - [Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
 
 ### Tools
-- [Sublime Text 2](http://www.sublimetext.com/)
-- [PyCharm](http://www.jetbrains.com/pycharm/)
-- [Emacs](http://www.gnu.org/software/emacs/)
+- [PyCharm - Powerful IDE for Python](http://www.jetbrains.com/pycharm/)
+- [Sublime Text 2 - Excellent text editor compatible with several programming languages](http://www.sublimetext.com/)
+- [Emacs - Simple text editor compatible with several programming languages](http://www.gnu.org/software/emacs/)
 - [SublimeLinter - PEP 8 Formatter for Sublime Text 2](https://github.com/SublimeLinter/SublimeLinter-for-ST2)
 - [virtualenv - Tool to create isolated Python environments](http://virtualenv.readthedocs.org/en/latest/)
 
