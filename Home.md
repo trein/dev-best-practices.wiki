@@ -8,11 +8,11 @@
 - [Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
 
 ### Tools
-- [PyCharm - Powerful IDE for Python](http://www.jetbrains.com/pycharm/)
-- [Sublime Text 2 - Excellent text editor compatible with several programming languages](http://www.sublimetext.com/)
-- [Emacs - Simple text editor compatible with several programming languages](http://www.gnu.org/software/emacs/)
-- [SublimeLinter - PEP 8 Formatter for Sublime Text 2](https://github.com/SublimeLinter/SublimeLinter-for-ST2)
-- [virtualenv - Tool to create isolated Python environments](http://virtualenv.readthedocs.org/en/latest/)
+- [PyCharm](http://www.jetbrains.com/pycharm/) - Powerful IDE for Python
+- [Sublime Text 2](http://www.sublimetext.com/) - Excellent text editor compatible with several programming languages
+- [Emacs](http://www.gnu.org/software/emacs/) - Simple text editor compatible with several programming languages
+- [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter-for-ST2) - PEP 8 Formatter for Sublime Text 2
+- [virtualenv](http://virtualenv.readthedocs.org/en/latest/) - Tool to create isolated Python environments
 
 ### TODO
 * Add Python Best practices and design patterns examples
