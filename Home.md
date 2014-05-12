@@ -7,6 +7,7 @@
 
 ### TODO
 * Add Python Best practices examples
+* Add Python automatic tests examples (unit, integration, acceptance tests)
 
 ### Contributing
 This document is a work-in-progress. In order to contribute to it, create a pull request with your change and add the motivation in the summary of your commit.
