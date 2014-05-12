@@ -1,6 +1,7 @@
 ## Software Development Best Practices
 
 - [Python Coding Standards](https://github.com/trein/dev-best-practices/wiki/Python-Coding-Standards)
+- [Python Design Patterns](https://github.com/trein/dev-best-practices/wiki/Python-Design-Patterns)
 - [Git Commit Best Practices](https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices)
 - [Git Tips](https://github.com/trein/dev-best-practices/wiki/Git-Tips)
 - [Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
