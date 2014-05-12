@@ -1,4 +1,4 @@
-# Development Best Practices
+# Software Development Best Practices
 
 - [Python Coding Standards](https://github.com/trein/dev-best-practices/wiki/Python-Coding-Standards)
 - [Git Commit Best Practices](https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices)
