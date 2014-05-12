@@ -8,7 +8,7 @@
 - [Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
 
 ### TODO
-* Add Python Best practices examples
+* Add Python Best practices and design patterns examples
 * Add Python automatic tests examples (unit, integration, acceptance tests)
 
 ### Contributing
