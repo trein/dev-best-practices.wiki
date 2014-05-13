@@ -8,7 +8,7 @@ GitHub tracks your changes by using the information provided by your `~/.gitconf
 ```
 [user]
 	name = Guilherme M. Trein
-	email = guitrein@yahoo.com.br
+	email = valid@email.com
 ```
 
 - Properly configure your difftool and mergetool.
