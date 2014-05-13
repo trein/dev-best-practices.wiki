@@ -12,7 +12,8 @@
 - [PyCharm](http://www.jetbrains.com/pycharm/) - Powerful IDE for Python
 - [Sublime Text 2](http://www.sublimetext.com/) - Excellent text editor compatible with several programming languages
 - [Emacs](http://www.gnu.org/software/emacs/) - Simple text editor compatible with several programming languages
-- [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter-for-ST2) - PEP 8 Formatter for Sublime Text 2
+- [SublimeLinter](https://github.com/SublimeLinter/SublimeLinter-for-ST2) - Inline lint highlighting for the Sublime Text 2 editor
+- [PEP 8 Auto Format](https://bitbucket.org/StephaneBunel/pythonpep8autoformat) - PEP 8 Formatter for Sublime Text 2
 - [virtualenv](http://virtualenv.readthedocs.org/en/latest/) - Tool to create isolated Python environments
 
 ### TODO
