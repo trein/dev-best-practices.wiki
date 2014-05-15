@@ -24,7 +24,7 @@ The difftool and mergetool are the software Git will execute during diff or conf
 
 - Create aliases for the most common used commands. You will noticed that you will end up issuing the same Git command several times a day. Creating aliases to the most common used commands can save precious minutes every day.
 ```
-alias]
+[alias]
 	st = status
 	ci = commit
 	br = branch
