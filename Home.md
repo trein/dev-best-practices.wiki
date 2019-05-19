@@ -6,7 +6,6 @@
 - [Git Commit Best Practices](https://github.com/trein/dev-best-practices/wiki/Git-Commit-Best-Practices)
 - [Git Tips](https://github.com/trein/dev-best-practices/wiki/Git-Tips)
 - [Code Review Check List](https://github.com/trein/dev-best-practices/wiki/Code-Review-Check-List)
-- [Software Life-Cycle, Continuous Integration and Continuous Delivery](https://github.com/trein/dev-best-practices/wiki/Software-Life-Cycle,-Continuous-Integration-and-Continuous-Delivery)
 
 ### Tools
 - [PyCharm](http://www.jetbrains.com/pycharm/) - Powerful IDE for Python
