@@ -1,6 +1,6 @@
 # Giasu app using Flutter
 
-An mobile application for HTcon's tutor and customer .
+An mobile application for HTcon's tutors and customers .
 
 ## To install dependencies:
 
